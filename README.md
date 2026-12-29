@@ -2,7 +2,7 @@
 
 **Industrial Engineer (UNESP) | MBA in Data Science, Analytics & AI (USP)**
 
-With ~5 years of experience in data, automation, and industrial strategy, I focus on bridging business problems with reliable data architecture and analytics. Open to opportunities as a **Senior Data Analyst**, **Data Engineer**, or **MLOps Specialist**.
+With ~5 years of experience in data, automation, and industrial strategy, I focus on bridging business problems with reliable data architecture and analytics.
 
 - 🌐 Read my technical notes & projects at **[brunoleite.blog](https://brunoleite.blog)**
 - 🎸 Fun fact: Fuelled by Hario V60 pour-over coffee, classical guitar, and deep dives into behavioral biology.
