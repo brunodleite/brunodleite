@@ -1,26 +1,24 @@
-👋 Hello there! My name is Bruno, I'm industrial engineering and data science student.
+# Hi, I'm Bruno Leite 👋
 
-👀 I’m interested in analysing problems and looking for solutions solve them!
+**Industrial Engineer (UNESP) | MBA in Data Science, Analytics & AI (USP)**
 
-🔭 Currently working as a Data Analyst.
+With ~5 years of experience in data, automation, and industrial strategy, I focus on bridging business problems with reliable data architecture and analytics. Open to opportunities as a **Senior Data Analyst**, **Data Engineer**, or **MLOps Specialist**.
 
-🔧 Techs and Tools: Python | SQL 
+- 🌐 Read my technical notes & projects at **[brunoleite.blog](https://brunoleite.blog)**
+- 🎸 Fun fact: Fuelled by Hario V60 pour-over coffee, classical guitar, and deep dives into behavioral biology.
 
-☕ Curiosity: I love coffee, play guitar, read books..!!
+---
 
-<div>
-  <a href="https://github.com/brunodleite">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=brunodleite&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-</div>
-  
-<html>
-  <br>
-  </html>  
-  
-<div>
-  <a href="https://www.linkedin.com/in/brunodsleite/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>   
-  <a href = "mailto:blleite03@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.instagram.com/_brunodleite/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href="https://medium.com/@bruno-d-leite" target="_blank"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" target="_blank"></a>
-</div>
- 
+### 🛠️ Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
